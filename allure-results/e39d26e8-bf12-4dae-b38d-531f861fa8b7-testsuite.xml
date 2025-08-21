@@ -1,0 +1,55 @@
+<?xml version='1.0'?>
+<ns2:test-suite xmlns:ns2='urn:model.allure.qatools.yandex.ru' start='1755741032092' stop='1755741148684'>
+    <name>Realizar Login</name>
+    <title>Realizar Login</title>
+    <test-cases>
+        <test-case start='1755741032187' status='passed' stop='1755741037324'>
+            <name>Realizar Login sem informar a senha</name>
+            <title>Realizar Login sem informar a senha</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+        </test-case>
+        <test-case start='1755741037350' status='passed' stop='1755741039675'>
+            <name>Realizar Login sem informar o usuario</name>
+            <title>Realizar Login sem informar o usuario</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+        </test-case>
+        <test-case start='1755741039746' status='passed' stop='1755741059321'>
+            <name>Realizar Cadastro</name>
+            <title>Realizar Cadastro</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+        </test-case>
+        <test-case start='1755741059373' status='passed' stop='1755741082332'>
+            <name>Realizar Cadastro de usuario/email já existente</name>
+            <title>Realizar Cadastro de usuario/email já existente</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+        </test-case>
+        <test-case start='1755741082423' status='passed' stop='1755741107652'>
+            <name>Realizar Login com sucesso</name>
+            <title>Realizar Login com sucesso</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+        </test-case>
+        <test-case start='1755741107706' status='passed' stop='1755741148683'>
+            <name>Realizar compra com sucesso</name>
+            <title>Realizar compra com sucesso</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+        </test-case>
+    </test-cases>
+</ns2:test-suite>
